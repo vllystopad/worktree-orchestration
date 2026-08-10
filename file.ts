@@ -1,0 +1,1 @@
+export const lol = () => { return 'lol' }
